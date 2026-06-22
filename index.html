@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA — AI-Powered Business Automation</title>
+<meta name="description" content="NEXORA automates your workflows, manages customers, and turns business data into decisions — so your team builds, not babysits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12C21 16.9706 16.9706 21 12 21" stroke="url(#g1)" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.4" fill="url(#g1)"/><defs><linearGradient id="g1" x1="3" y1="3" x2="21" y2="21"><stop stop-color="#7C6CF0"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs></svg></span>
+      <span class="brand-name">NEXORA</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">Product</a>
+      <a href="#showcase">Platform</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Customers</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode" title="Toggle theme">
+        <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      </button>
+      <a href="#" class="nav-login">Sign in</a>
+      <a href="#pricing" class="btn btn-primary btn-small">Start free trial</a>
+    </div>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#features">Product</a>
+    <a href="#showcase">Platform</a>
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#testimonials">Customers</a>
+    <div class="mobile-menu-actions">
+      <a href="#" class="nav-login">Sign in</a>
+      <a href="#pricing" class="btn btn-primary">Start free trial</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="signalCanvas" class="signal-canvas"></canvas>
+    <div class="hero-inner">
+      <div class="hero-copy" data-reveal>
+        <a href="#" class="eyebrow-pill">
+          <span class="pulse-dot"></span>
+          Now reading 40,000+ workflows live
+        </a>
+        <h1 class="hero-title">
+          Automate your entire business with <span class="text-gradient">AI-native</span> workflows.
+        </h1>
+        <p class="hero-sub">
+          NEXORA connects your tools, learns how your business actually runs, and quietly takes the repetitive work off your team's plate — so growth stops depending on headcount.
+        </p>
+        <div class="hero-ctas">
+          <a href="#pricing" class="btn btn-primary btn-large">
+            Start free trial
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="btn btn-ghost btn-large" id="watchDemoBtn">
+            <span class="play-icon"><svg width="10" height="12" viewBox="0 0 10 12" fill="currentColor"><path d="M0 0L10 6L0 12V0Z"/></svg></span>
+            Watch demo
+          </button>
+        </div>
+        <div class="hero-meta">
+          <span>No credit card required</span>
+          <span class="dot-sep">·</span>
+          <span>14-day free trial</span>
+          <span class="dot-sep">·</span>
+          <span>Cancel anytime</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal data-reveal-delay="1">
+        <div class="hero-card-float hero-card-1">
+          <div class="hcf-row"><span class="hcf-label">Automations live</span><span class="hcf-value text-gradient">1,248</span></div>
+          <div class="hcf-spark">
+            <svg viewBox="0 0 100 28" preserveAspectRatio="none"><polyline points="0,22 12,18 24,20 36,12 48,14 60,6 72,9 84,3 100,5" /></svg>
+          </div>
+        </div>
+        <div class="hero-card-float hero-card-2">
+          <div class="hcf-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>
+          <div class="hcf-text">
+            <strong>Invoice #4471 reconciled</strong>
+            <span>Auto-matched in 0.4s</span>
+          </div>
+        </div>
+
+        <div class="dashboard-mock">
+          <div class="dm-titlebar">
+            <span class="dm-dot dm-dot-r"></span><span class="dm-dot dm-dot-y"></span><span class="dm-dot dm-dot-g"></span>
+            <span class="dm-title">Nexora — Revenue Operations</span>
+          </div>
+          <div class="dm-body">
+            <aside class="dm-sidebar">
+              <div class="dm-side-item dm-side-active">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                Overview
+              </div>
+              <div class="dm-side-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
+                Workflows
+              </div>
+              <div class="dm-side-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.2"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg>
+                Customers
+              </div>
+              <div class="dm-side-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3m0 12v3M5 12H2m20 0h-3M6.3 6.3 4.5 4.5m14.1 1.8 1.8-1.8M6.3 17.7l-1.8 1.8m14.1-1.8 1.8 1.8"/><circle cx="12" cy="12" r="4"/></svg>
+                AI Insights
+              </div>
+            </aside>
+            <div class="dm-main">
+              <div class="dm-stat-row">
+                <div class="dm-stat">
+                  <span class="dm-stat-label">Revenue recovered</span>
+                  <span class="dm-stat-value">$184,240</span>
+                  <span class="dm-stat-delta dm-up">▲ 18.4%</span>
+                </div>
+                <div class="dm-stat">
+                  <span class="dm-stat-label">Hours saved / mo</span>
+                  <span class="dm-stat-value">2,310</span>
+                  <span class="dm-stat-delta dm-up">▲ 9.1%</span>
+                </div>
+                <div class="dm-stat">
+                  <span class="dm-stat-label">Churn risk</span>
+                  <span class="dm-stat-value">2.1%</span>
+                  <span class="dm-stat-delta dm-down">▼ 0.6%</span>
+                </div>
+              </div>
+              <div class="dm-chart-panel">
+                <div class="dm-chart-head">
+                  <span>Automated revenue flow</span>
+                  <span class="dm-chart-tag">Last 30 days</span>
+                </div>
+                <svg class="dm-chart" viewBox="0 0 400 120" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#7C6CF0" stop-opacity="0.45"/>
+                      <stop offset="100%" stop-color="#7C6CF0" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <polyline class="dm-chart-area" fill="url(#areaGrad)" points="0,100 0,80 30,84 60,60 90,68 120,42 150,50 180,28 210,38 240,20 270,30 300,14 330,24 360,10 400,16 400,120 0,120"/>
+                  <polyline class="dm-chart-line" points="0,80 30,84 60,60 90,68 120,42 150,50 180,28 210,38 240,20 270,30 300,14 330,24 360,10 400,16" />
+                </svg>
+              </div>
+              <div class="dm-bars-panel">
+                <div class="dm-chart-head"><span>Workflow load by team</span></div>
+                <div class="dm-bars">
+                  <div class="dm-bar" style="--h:62%"><span class="dm-bar-tip">Sales</span></div>
+                  <div class="dm-bar" style="--h:88%"><span class="dm-bar-tip">Ops</span></div>
+                  <div class="dm-bar" style="--h:45%"><span class="dm-bar-tip">Support</span></div>
+                  <div class="dm-bar" style="--h:71%"><span class="dm-bar-tip">Finance</span></div>
+                  <div class="dm-bar" style="--h:54%"><span class="dm-bar-tip">Success</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <section class="trust" data-reveal>
+    <p class="trust-label">Trusted by operations teams at</p>
+    <div class="trust-logos">
+      <span class="trust-logo">Verdant</span>
+      <span class="trust-logo">Holloway&nbsp;&amp;&nbsp;Finch</span>
+      <span class="trust-logo">Kindra</span>
+      <span class="trust-logo">Outpost&nbsp;Labs</span>
+      <span class="trust-logo">Marrow</span>
+      <span class="trust-logo">Civic&nbsp;Systems</span>
+      <span class="trust-logo">Fathom</span>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="features" id="features">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Platform</span>
+      <h2>Every part of the back office, running itself.</h2>
+      <p>NEXORA isn't a chatbot bolted onto your CRM. It's a system of record that watches, decides, and acts — with you always one click from full visibility.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon" style="--c1:#7C6CF0;--c2:#00D4FF">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L4.5 13.5H11L10 22L19.5 9.5H13L13 2Z" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Workflow automation</h3>
+        <p>Turn any repeatable process into a self-running pipeline — no engineers, no brittle scripts, no babysitting.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon" style="--c1:#00D4FF;--c2:#7C6CF0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.2"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg>
+        </div>
+        <h3>Customer intelligence</h3>
+        <p>Every account, ticket, and invoice in one timeline — so your team always knows exactly where a relationship stands.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon" style="--c1:#7C6CF0;--c2:#A78BFA">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3m0 12v3M5 12H2m20 0h-3M6.3 6.3 4.5 4.5m14.1 1.8 1.8-1.8M6.3 17.7l-1.8 1.8m14.1-1.8 1.8 1.8"/><circle cx="12" cy="12" r="4"/></svg>
+        </div>
+        <h3>AI growth insights</h3>
+        <p>NEXORA flags churn risk, upsell windows, and revenue leaks before they show up in a spreadsheet.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon" style="--c1:#00D4FF;--c2:#38BDF8">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 14h2"/></svg>
+        </div>
+        <h3>Unified integrations</h3>
+        <p>Connect your stack once — Stripe, Slack, HubSpot, your data warehouse — and let NEXORA route the data.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon" style="--c1:#A78BFA;--c2:#7C6CF0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 6 7 1-5 5 1.5 7-6.5-3.5L5 21l1.5-7-5-5 7-1 3.5-6z"/></svg>
+        </div>
+        <h3>Smart approvals</h3>
+        <p>Route exceptions to the right human, automatically, with full context attached — nothing falls through Slack.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon" style="--c1:#38BDF8;--c2:#7C6CF0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="4" height="9"/><rect x="10" y="6" width="4" height="14"/><rect x="17" y="3" width="4" height="17"/></svg>
+        </div>
+        <h3>Forecasting engine</h3>
+        <p>Live, model-driven forecasts that update the moment your pipeline does — not once a quarter.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT SHOWCASE ============ -->
+  <section class="showcase" id="showcase">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Inside NEXORA</span>
+      <h2>One workspace. Every signal.</h2>
+      <p>From first signup to renewal, your whole revenue lifecycle rendered in real time — built for the people who actually run operations.</p>
+    </div>
+
+    <div class="showcase-frame" data-reveal>
+      <div class="dashboard-mock dashboard-mock-large">
+        <div class="dm-titlebar">
+          <span class="dm-dot dm-dot-r"></span><span class="dm-dot dm-dot-y"></span><span class="dm-dot dm-dot-g"></span>
+          <span class="dm-title">app.nexora.ai/insights</span>
+        </div>
+        <div class="dm-body">
+          <aside class="dm-sidebar">
+            <div class="dm-side-item dm-side-active">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+              Overview
+            </div>
+            <div class="dm-side-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
+              Workflows
+            </div>
+            <div class="dm-side-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.2"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg>
+              Customers
+            </div>
+            <div class="dm-side-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3m0 12v3M5 12H2m20 0h-3M6.3 6.3 4.5 4.5m14.1 1.8 1.8-1.8M6.3 17.7l-1.8 1.8m14.1-1.8 1.8 1.8"/><circle cx="12" cy="12" r="4"/></svg>
+              AI Insights
+            </div>
+            <div class="dm-side-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 14h2"/></svg>
+              Integrations
+            </div>
+            <div class="dm-side-bottom">
+              <div class="dm-side-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 009.6 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9.6a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+                Settings
+              </div>
+            </div>
+          </aside>
+          <div class="dm-main dm-main-large">
+            <div class="dm-stat-row">
+              <div class="dm-stat">
+                <span class="dm-stat-label">MRR</span>
+                <span class="dm-stat-value">$402,180</span>
+                <span class="dm-stat-delta dm-up">▲ 12.7%</span>
+              </div>
+              <div class="dm-stat">
+                <span class="dm-stat-label">Active automations</span>
+                <span class="dm-stat-value">1,248</span>
+                <span class="dm-stat-delta dm-up">▲ 6.3%</span>
+              </div>
+              <div class="dm-stat">
+                <span class="dm-stat-label">Avg. resolution time</span>
+                <span class="dm-stat-value">11m</span>
+                <span class="dm-stat-delta dm-up">▲ 31% faster</span>
+              </div>
+              <div class="dm-stat">
+                <span class="dm-stat-label">Churn risk</span>
+                <span class="dm-stat-value">2.1%</span>
+                <span class="dm-stat-delta dm-down">▼ 0.6%</span>
+              </div>
+            </div>
+
+            <div class="dm-grid-2">
+              <div class="dm-chart-panel">
+                <div class="dm-chart-head">
+                  <span>Revenue automated vs. manual</span>
+                  <span class="dm-chart-tag">90 days</span>
+                </div>
+                <svg class="dm-chart" viewBox="0 0 400 140" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="areaGrad2" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.4"/>
+                      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <polyline class="dm-chart-area" fill="url(#areaGrad2)" points="0,120 0,100 40,108 80,80 120,90 160,55 200,68 240,35 280,48 320,20 360,32 400,12 400,140 0,140"/>
+                  <polyline class="dm-chart-line" points="0,100 40,108 80,80 120,90 160,55 200,68 240,35 280,48 320,20 360,32 400,12" />
+                  <polyline class="dm-chart-line dm-chart-line-secondary" points="0,128 40,124 80,118 120,122 160,112 200,116 240,104 280,108 320,98 360,102 400,92" />
+                </svg>
+              </div>
+              <div class="dm-insight-panel">
+                <div class="dm-chart-head"><span>AI Insights</span></div>
+                <div class="dm-insight-item">
+                  <span class="dm-insight-tag dm-insight-warn">Risk</span>
+                  <p>3 enterprise accounts show usage drop &gt;20% this week.</p>
+                </div>
+                <div class="dm-insight-item">
+                  <span class="dm-insight-tag dm-insight-good">Opportunity</span>
+                  <p>12 accounts are ready for a plan upgrade based on usage.</p>
+                </div>
+                <div class="dm-insight-item">
+                  <span class="dm-insight-tag dm-insight-info">Automation</span>
+                  <p>Billing reconciliation saved 412 hours this month.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="dm-bars-panel">
+              <div class="dm-chart-head"><span>Workflow load by team</span></div>
+              <div class="dm-bars">
+                <div class="dm-bar" style="--h:62%"><span class="dm-bar-tip">Sales</span></div>
+                <div class="dm-bar" style="--h:88%"><span class="dm-bar-tip">Ops</span></div>
+                <div class="dm-bar" style="--h:45%"><span class="dm-bar-tip">Support</span></div>
+                <div class="dm-bar" style="--h:71%"><span class="dm-bar-tip">Finance</span></div>
+                <div class="dm-bar" style="--h:54%"><span class="dm-bar-tip">Success</span></div>
+                <div class="dm-bar" style="--h:79%"><span class="dm-bar-tip">RevOps</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase-glow"></div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how" id="how">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Onboarding</span>
+      <h2>Live in an afternoon, not a quarter.</h2>
+      <p>No migration project. No implementation team. Most customers are fully automated within their first week.</p>
+    </div>
+
+    <div class="how-steps">
+      <div class="how-step" data-reveal>
+        <div class="how-step-num">01</div>
+        <h3>Connect your tools</h3>
+        <p>Link your CRM, billing, support desk, and data warehouse in a few clicks — NEXORA maps the relationships automatically.</p>
+      </div>
+      <div class="how-connector" aria-hidden="true"></div>
+      <div class="how-step" data-reveal data-reveal-delay="1">
+        <div class="how-step-num">02</div>
+        <h3>AI analyzes your business</h3>
+        <p>NEXORA studies how work actually moves through your org and surfaces the patterns worth automating first.</p>
+      </div>
+      <div class="how-connector" aria-hidden="true"></div>
+      <div class="how-step" data-reveal data-reveal-delay="2">
+        <div class="how-step-num">03</div>
+        <h3>Automate everything</h3>
+        <p>Approve the recommended workflows once. From there, NEXORA runs them — and keeps improving on its own.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="pricing" id="pricing">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Pricing</span>
+      <h2>Plans that scale with your operation.</h2>
+      <p>Start free. Upgrade only when automation is paying for itself — most teams see that inside the first month.</p>
+    </div>
+
+    <div class="pricing-toggle" data-reveal>
+      <span class="pt-label" id="ptMonthly">Monthly</span>
+      <button class="toggle-switch" id="billingToggle" role="switch" aria-checked="false" aria-label="Toggle yearly billing">
+        <span class="toggle-knob"></span>
+      </button>
+      <span class="pt-label" id="ptYearly">Yearly <span class="pt-badge">Save 20%</span></span>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card" data-reveal>
+        <h3>Starter</h3>
+        <p class="price-desc">For small teams automating their first few workflows.</p>
+        <div class="price-amount">
+          <span class="price-currency">$</span>
+          <span class="price-value" data-monthly="29" data-yearly="23">29</span>
+          <span class="price-period">/mo</span>
+        </div>
+        <p class="price-billed-note" data-monthly-note="Billed monthly" data-yearly-note="Billed yearly at $276">Billed monthly</p>
+        <a href="#" class="btn btn-outline btn-full">Start free trial</a>
+        <ul class="price-features">
+          <li>Up to 5 active workflows</li>
+          <li>2,000 automation runs / mo</li>
+          <li>Core integrations</li>
+          <li>Email support</li>
+        </ul>
+      </div>
+
+      <div class="price-card price-card-featured" data-reveal data-reveal-delay="1">
+        <span class="price-badge">Most popular</span>
+        <h3>Growth</h3>
+        <p class="price-desc">For teams ready to automate revenue operations end-to-end.</p>
+        <div class="price-amount">
+          <span class="price-currency">$</span>
+          <span class="price-value" data-monthly="89" data-yearly="71">89</span>
+          <span class="price-period">/mo</span>
+        </div>
+        <p class="price-billed-note" data-monthly-note="Billed monthly" data-yearly-note="Billed yearly at $852">Billed monthly</p>
+        <a href="#" class="btn btn-primary btn-full">Start free trial</a>
+        <ul class="price-features">
+          <li>Unlimited active workflows</li>
+          <li>50,000 automation runs / mo</li>
+          <li>AI growth insights</li>
+          <li>Priority support + onboarding</li>
+          <li>Advanced approval routing</li>
+        </ul>
+      </div>
+
+      <div class="price-card" data-reveal data-reveal-delay="2">
+        <h3>Enterprise</h3>
+        <p class="price-desc">For organizations with complex, multi-team automation needs.</p>
+        <div class="price-amount">
+          <span class="price-value-custom">Custom</span>
+        </div>
+        <p class="price-billed-note">Tailored to your usage</p>
+        <a href="#" class="btn btn-outline btn-full">Talk to sales</a>
+        <ul class="price-features">
+          <li>Unlimited everything</li>
+          <li>Dedicated success manager</li>
+          <li>Custom data residency</li>
+          <li>SAML SSO &amp; audit logs</li>
+          <li>99.99% uptime SLA</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Customers</span>
+      <h2>Operators trust NEXORA with the real numbers.</h2>
+    </div>
+
+    <div class="testimonial-grid">
+      <article class="testimonial-card testimonial-large" data-reveal>
+        <p class="testimonial-quote">"We replaced four spreadsheets and a part-time hire with one NEXORA workflow. Revenue ops finally feels like a system instead of a fire drill."</p>
+        <div class="testimonial-author">
+          <span class="avatar" style="--av1:#7C6CF0;--av2:#00D4FF">EM</span>
+          <div>
+            <strong>Elena Marsh</strong>
+            <span>VP Operations, Holloway &amp; Finch</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card" data-reveal data-reveal-delay="1">
+        <p class="testimonial-quote">"The AI insights caught a churn pattern our CS team hadn't noticed. We saved an account worth $80K in renewal."</p>
+        <div class="testimonial-author">
+          <span class="avatar" style="--av1:#00D4FF;--av2:#7C6CF0">DK</span>
+          <div>
+            <strong>David Kim</strong>
+            <span>Head of Customer Success, Kindra</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card" data-reveal data-reveal-delay="2">
+        <p class="testimonial-quote">"Setup took one afternoon. By the next morning, invoice reconciliation was already running itself."</p>
+        <div class="testimonial-author">
+          <span class="avatar" style="--av1:#A78BFA;--av2:#7C6CF0">SR</span>
+          <div>
+            <strong>Sofia Reyes</strong>
+            <span>Finance Lead, Outpost Labs</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card" data-reveal data-reveal-delay="1">
+        <p class="testimonial-quote">"NEXORA is the rare automation tool that feels designed for the people actually doing the work, not just the dashboard."</p>
+        <div class="testimonial-author">
+          <span class="avatar" style="--av1:#38BDF8;--av2:#00D4FF">JT</span>
+          <div>
+            <strong>Jordan Tate</strong>
+            <span>COO, Marrow</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card" data-reveal data-reveal-delay="2">
+        <p class="testimonial-quote">"We scaled from 40 to 200 customers without adding a single ops headcount. That's the entire pitch, and it held up."</p>
+        <div class="testimonial-author">
+          <span class="avatar" style="--av1:#7C6CF0;--av2:#38BDF8">NP</span>
+          <div>
+            <strong>Nadia Petrova</strong>
+            <span>Founder, Civic Systems</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta">
+    <div class="final-cta-glow"></div>
+    <div class="final-cta-inner" data-reveal>
+      <h2>Start building your<br>automated future today.</h2>
+      <p>Join the operations teams who stopped doing the busywork and started running the business.</p>
+      <a href="#pricing" class="btn btn-primary btn-large">
+        Start free trial
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12C21 16.9706 16.9706 21 12 21" stroke="url(#g2)" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.4" fill="url(#g2)"/><defs><linearGradient id="g2" x1="3" y1="3" x2="21" y2="21"><stop stop-color="#7C6CF0"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs></svg></span>
+        <span class="brand-name">NEXORA</span>
+      </a>
+      <p>AI-native automation for the teams who run the business behind the business.</p>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#showcase">Platform</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#">Integrations</a>
+        <a href="#">Changelog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Security</a>
+        <a href="#">DPA</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="https://x.com/">X / Twitter</a>
+        <a href="Linkdin.com">LinkedIn</a>
+        <a href="github.com">GitHub</a>
+        <a href="Youtube.com">YouTube</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 NEXORA, Inc. All rights reserved.</span>
+    <span class="footer-status"><span class="pulse-dot"></span>All systems operational</span>
+  </div>
+</footer>
+
+<!-- ============ DEMO MODAL ============ -->
+<div class="modal-overlay" id="demoModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-screen">
+      <div class="modal-screen-pulse"></div>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+    <h3>Product demo</h3>
+    <p>This is a design concept — in a real deployment, this would embed your product walkthrough video.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

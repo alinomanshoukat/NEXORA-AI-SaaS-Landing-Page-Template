@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — NEXORA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  .nf-wrap { text-align: center; padding: 24px; position: relative; max-width: 480px; }
+  .nf-code {
+    font-family: var(--font-mono);
+    font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--grad-2); margin-bottom: 22px; display: inline-flex; align-items: center; gap: 8px;
+  }
+  .nf-orb {
+    width: 120px; height: 120px; margin: 0 auto 36px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, rgba(124,108,240,0.5), rgba(0,212,255,0.15) 60%, transparent 80%);
+    border: 1px solid var(--border-strong);
+    position: relative;
+    animation: drift 5s ease-in-out infinite;
+  }
+  .nf-orb::after {
+    content: '';
+    position: absolute; inset: -16px;
+    border: 1px solid rgba(124,108,240,0.25);
+    border-radius: 50%;
+    animation: ring 3.5s ease-out infinite;
+  }
+  @keyframes drift { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-14px) rotate(8deg); } }
+  @keyframes ring { 0% { transform: scale(0.8); opacity: 0.6; } 100% { transform: scale(1.5); opacity: 0; } }
+  .nf-wrap h1 {
+    font-family: var(--font-display); font-weight: 800;
+    font-size: clamp(26px, 5vw, 34px); letter-spacing: -0.02em;
+    margin-bottom: 14px;
+  }
+  .nf-wrap p { color: var(--text-secondary); font-size: 15.5px; margin-bottom: 32px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="nf-wrap">
+  <div class="nf-orb"></div>
+  <span class="nf-code">Error 404</span>
+  <h1>This page drifted into the void.</h1>
+  <p>The workflow you're looking for doesn't exist — or it automated itself somewhere we can't see.</p>
+  <a href="index.html" class="btn btn-primary btn-large">
+    Go home
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</div>
+</body>
+</html>
